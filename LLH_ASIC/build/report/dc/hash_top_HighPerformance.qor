@@ -1,0 +1,376 @@
+ 
+****************************************
+Report : qor
+Design : hash_top
+Version: P-2019.03
+Date   : Mon Dec 14 11:18:34 2026
+****************************************
+
+
+  Timing Path Group 'node_clock'
+  -----------------------------------
+  Levels of Logic:              19.00
+  Critical Path Length:          0.94
+  Critical Path Slack:           0.00
+  Critical Path Clk Period:      1.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:        123
+  Hierarchical Port Count:      61733
+  Leaf Cell Count:             135276
+  Buf/Inv Cell Count:           15382
+  Buf Cell Count:                 753
+  Inv Cell Count:               14629
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:    128910
+  Sequential Cell Count:         6366
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:    33622.475211
+  Noncombinational Area:  5634.625613
+  Buf/Inv Area:           1874.792458
+  Total Buffer Area:           140.30
+  Total Inverter Area:        1734.49
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:             39257.100824
+  Design Area:           39257.100824
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:        135890
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: node53
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.12
+  Logic Optimization:                 33.64
+  Mapping Optimization:             2064.28
+  -----------------------------------------
+  Overall Compile Time:            10313.99
+  Overall Compile Wall Clock Time:  1021.35
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1
+ 
+****************************************
+Report : area
+Design : hash_top
+Version: P-2019.03
+Date   : Mon Dec 14 11:18:45 2026
+****************************************
+
+Library(s) Used:
+
+
+Number of ports:                        62085
+Number of nets:                        195108
+Number of cells:                       135826
+Number of combinational cells:         128910
+Number of sequential cells:              6366
+Number of macros/black boxes:               0
+Number of buf/inv:                      15382
+Number of references:                       9
+
+Combinational area:              33622.475211
+Buf/Inv area:                     1874.792458
+Noncombinational area:            5634.625613
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 39257.100824
+Total area:                 undefined
+ 
+****************************************
+Report : area
+Design : hash_top
+Version: P-2019.03
+Date   : Mon Dec 14 11:18:45 2026
+****************************************
+
+Library(s) Used:
+
+
+Number of ports:                        62085
+Number of nets:                        195108
+Number of cells:                       135826
+Number of combinational cells:         128910
+Number of sequential cells:              6366
+Number of macros/black boxes:               0
+Number of buf/inv:                      15382
+Number of references:                       9
+
+Combinational area:              33622.475211
+Buf/Inv area:                     1874.792458
+Noncombinational area:            5634.625613
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 39257.100824
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ----------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-  Black-
+                                  Total       Total    national    national   boxes   Design
+--------------------------------  ----------  -------  ----------  ---------  ------  ----------------------------------------------
+hash_top                          39257.1008    100.0     26.0628     0.0000  0.0000  hash_top
+u_axi                               337.2687      0.9    225.4602   109.1543  0.0000  LLH_axi_slave_0
+u_axi/aclk_cg_clock_0                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_axi_slave_0_2
+u_axi/aclk_cg_clock_1                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_axi_slave_0_1
+u_axi/aclk_cg_clock_2                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_axi_slave_0_0
+u_core                            35990.3605     91.7   3344.1915  4565.7170  0.0000  LLH_hash_core_0
+u_core/clk_cg_clock_0                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_hash_core_0_3
+u_core/clk_cg_clock_1                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_hash_core_0_2
+u_core/clk_cg_clock_2                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_hash_core_0_1
+u_core/clk_cg_clock_3                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_hash_core_0_0
+u_core/round_pipe_0__first_u_round
+                                   6807.6381     17.3   5067.9153     0.0000  0.0000  LLH_llh_round_W_MAX128_ROWS24_3
+u_core/round_pipe_0__first_u_round/u_shift0
+                                     62.3739      0.2     62.3739     0.0000  0.0000  LLH_barrel_shifter_S323_S642_S962_S1281_3
+u_core/round_pipe_0__first_u_round/u_shift1
+                                     70.5208      0.2     70.5208     0.0000  0.0000  LLH_barrel_shifter_S3216_S6425_S9611_S12816_3
+u_core/round_pipe_0__first_u_round/u_shift10
+                                     73.3225      0.2     73.3225     0.0000  0.0000  LLH_barrel_shifter_S3231_S6462_S966_S128105_3
+u_core/round_pipe_0__first_u_round/u_shift11
+                                     79.3313      0.2     79.3313     0.0000  0.0000  LLH_barrel_shifter_S3228_S6433_S9643_S12848_3
+u_core/round_pipe_0__first_u_round/u_shift12
+                                     73.0644      0.2     73.0644     0.0000  0.0000  LLH_barrel_shifter_S3210_S641_S965_S12876_3
+u_core/round_pipe_0__first_u_round/u_shift13
+                                     73.0276      0.2     73.0276     0.0000  0.0000  LLH_barrel_shifter_S3215_S6430_S9632_S128103_3
+u_core/round_pipe_0__first_u_round/u_shift14
+                                     79.1101      0.2     79.1101     0.0000  0.0000  LLH_barrel_shifter_S324_S6431_S9667_S12826_3
+u_core/round_pipe_0__first_u_round/u_shift15
+                                     72.2903      0.2     72.2903     0.0000  0.0000  LLH_barrel_shifter_S329_S644_S9614_S128101_3
+u_core/round_pipe_0__first_u_round/u_shift16
+                                     64.0328      0.2     64.0328     0.0000  0.0000  LLH_barrel_shifter_S327_S6438_S9670_S1285_3
+u_core/round_pipe_0__first_u_round/u_shift17
+                                     81.5063      0.2     81.5063     0.0000  0.0000  LLH_barrel_shifter_S3220_S645_S967_S12836_3
+u_core/round_pipe_0__first_u_round/u_shift18
+                                     74.2441      0.2     74.2441     0.0000  0.0000  LLH_barrel_shifter_S3217_S648_S9648_S12891_3
+u_core/round_pipe_0__first_u_round/u_shift19
+                                     72.1797      0.2     72.1797     0.0000  0.0000  LLH_barrel_shifter_S3230_S6447_S961_S12842_3
+u_core/round_pipe_0__first_u_round/u_shift2
+                                     79.0364      0.2     79.0364     0.0000  0.0000  LLH_barrel_shifter_S3213_S6420_S9628_S12855_3
+u_core/round_pipe_0__first_u_round/u_shift20
+                                     72.0691      0.2     72.0691     0.0000  0.0000  LLH_barrel_shifter_S3212_S6419_S9655_S12878_3
+u_core/round_pipe_0__first_u_round/u_shift21
+                                     79.1470      0.2     79.1470     0.0000  0.0000  LLH_barrel_shifter_S321_S6452_S9694_S128113_3
+u_core/round_pipe_0__first_u_round/u_shift22
+                                     77.8936      0.2     77.8936     0.0000  0.0000  LLH_barrel_shifter_S326_S6457_S9645_S12844_3
+u_core/round_pipe_0__first_u_round/u_shift23
+                                     52.6787      0.1     52.6787     0.0000  0.0000  LLH_barrel_shifter_S3227_S6434_S964_S128127_3
+u_core/round_pipe_0__first_u_round/u_shift3
+                                     73.9123      0.2     73.9123     0.0000  0.0000  LLH_barrel_shifter_S3226_S6451_S9653_S128118_3
+u_core/round_pipe_0__first_u_round/u_shift4
+                                     65.4336      0.2     65.4336     0.0000  0.0000  LLH_barrel_shifter_S328_S6415_S9619_S12810_3
+u_core/round_pipe_0__first_u_round/u_shift5
+                                     73.6543      0.2     73.6543     0.0000  0.0000  LLH_barrel_shifter_S3229_S6440_S9634_S12829_3
+u_core/round_pipe_0__first_u_round/u_shift6
+                                     73.3962      0.2     73.3962     0.0000  0.0000  LLH_barrel_shifter_S322_S6437_S9657_S12872_3
+u_core/round_pipe_0__first_u_round/u_shift7
+                                     71.5162      0.2     71.5162     0.0000  0.0000  LLH_barrel_shifter_S3223_S646_S9688_S12811_3
+u_core/round_pipe_0__first_u_round/u_shift8
+                                     75.5343      0.2     75.5343     0.0000  0.0000  LLH_barrel_shifter_S3221_S6436_S9652_S12835_3
+u_core/round_pipe_0__first_u_round/u_shift9
+                                     70.4471      0.2     70.4471     0.0000  0.0000  LLH_barrel_shifter_S3218_S6463_S9673_S12858_3
+u_core/round_pipe_1__subsequent_u_round
+                                   7060.2671     18.0   5262.6310     0.0000  0.0000  LLH_llh_round_W_MAX128_ROWS24_2
+u_core/round_pipe_1__subsequent_u_round/u_shift0
+                                     59.3879      0.2     59.3879     0.0000  0.0000  LLH_barrel_shifter_S323_S642_S962_S1281_2
+u_core/round_pipe_1__subsequent_u_round/u_shift1
+                                     77.1564      0.2     77.1564     0.0000  0.0000  LLH_barrel_shifter_S3216_S6425_S9611_S12816_2
+u_core/round_pipe_1__subsequent_u_round/u_shift10
+                                     72.4746      0.2     72.4746     0.0000  0.0000  LLH_barrel_shifter_S3231_S6462_S966_S128105_2
+u_core/round_pipe_1__subsequent_u_round/u_shift11
+                                     74.5390      0.2     74.5390     0.0000  0.0000  LLH_barrel_shifter_S3228_S6433_S9643_S12848_2
+u_core/round_pipe_1__subsequent_u_round/u_shift12
+                                     76.0504      0.2     76.0504     0.0000  0.0000  LLH_barrel_shifter_S3210_S641_S965_S12876_2
+u_core/round_pipe_1__subsequent_u_round/u_shift13
+                                     78.8152      0.2     78.8152     0.0000  0.0000  LLH_barrel_shifter_S3215_S6430_S9632_S128103_2
+u_core/round_pipe_1__subsequent_u_round/u_shift14
+                                     82.0593      0.2     82.0593     0.0000  0.0000  LLH_barrel_shifter_S324_S6431_S9667_S12826_2
+u_core/round_pipe_1__subsequent_u_round/u_shift15
+                                     72.5852      0.2     72.5852     0.0000  0.0000  LLH_barrel_shifter_S329_S644_S9614_S128101_2
+u_core/round_pipe_1__subsequent_u_round/u_shift16
+                                     63.0006      0.2     63.0006     0.0000  0.0000  LLH_barrel_shifter_S327_S6438_S9670_S1285_2
+u_core/round_pipe_1__subsequent_u_round/u_shift17
+                                     82.9071      0.2     82.9071     0.0000  0.0000  LLH_barrel_shifter_S3220_S645_S967_S12836_2
+u_core/round_pipe_1__subsequent_u_round/u_shift18
+                                     76.3085      0.2     76.3085     0.0000  0.0000  LLH_barrel_shifter_S3217_S648_S9648_S12891_2
+u_core/round_pipe_1__subsequent_u_round/u_shift19
+                                     75.3869      0.2     75.3869     0.0000  0.0000  LLH_barrel_shifter_S3230_S6447_S961_S12842_2
+u_core/round_pipe_1__subsequent_u_round/u_shift2
+                                     83.0546      0.2     83.0546     0.0000  0.0000  LLH_barrel_shifter_S3213_S6420_S9628_S12855_2
+u_core/round_pipe_1__subsequent_u_round/u_shift20
+                                     76.6771      0.2     76.6771     0.0000  0.0000  LLH_barrel_shifter_S3212_S6419_S9655_S12878_2
+u_core/round_pipe_1__subsequent_u_round/u_shift21
+                                     71.1475      0.2     71.1475     0.0000  0.0000  LLH_barrel_shifter_S321_S6452_S9694_S128113_2
+u_core/round_pipe_1__subsequent_u_round/u_shift22
+                                     77.3407      0.2     77.3407     0.0000  0.0000  LLH_barrel_shifter_S326_S6457_S9645_S12844_2
+u_core/round_pipe_1__subsequent_u_round/u_shift23
+                                     63.9590      0.2     63.9590     0.0000  0.0000  LLH_barrel_shifter_S3227_S6434_S964_S128127_2
+u_core/round_pipe_1__subsequent_u_round/u_shift3
+                                     75.2026      0.2     75.2026     0.0000  0.0000  LLH_barrel_shifter_S3226_S6451_S9653_S128118_2
+u_core/round_pipe_1__subsequent_u_round/u_shift4
+                                     79.7000      0.2     79.7000     0.0000  0.0000  LLH_barrel_shifter_S328_S6415_S9619_S12810_2
+u_core/round_pipe_1__subsequent_u_round/u_shift5
+                                     81.3957      0.2     81.3957     0.0000  0.0000  LLH_barrel_shifter_S3229_S6440_S9634_S12829_2
+u_core/round_pipe_1__subsequent_u_round/u_shift6
+                                     78.5940      0.2     78.5940     0.0000  0.0000  LLH_barrel_shifter_S322_S6437_S9657_S12872_2
+u_core/round_pipe_1__subsequent_u_round/u_shift7
+                                     72.9170      0.2     72.9170     0.0000  0.0000  LLH_barrel_shifter_S3223_S646_S9688_S12811_2
+u_core/round_pipe_1__subsequent_u_round/u_shift8
+                                     76.6771      0.2     76.6771     0.0000  0.0000  LLH_barrel_shifter_S3221_S6436_S9652_S12835_2
+u_core/round_pipe_1__subsequent_u_round/u_shift9
+                                     70.2996      0.2     70.2996     0.0000  0.0000  LLH_barrel_shifter_S3218_S6463_S9673_S12858_2
+u_core/round_pipe_2__subsequent_u_round
+                                   7045.4846     17.9   5239.6278     0.0000  0.0000  LLH_llh_round_W_MAX128_ROWS24_1
+u_core/round_pipe_2__subsequent_u_round/u_shift0
+                                     63.6273      0.2     63.6273     0.0000  0.0000  LLH_barrel_shifter_S323_S642_S962_S1281_1
+u_core/round_pipe_2__subsequent_u_round/u_shift1
+                                     76.8983      0.2     76.8983     0.0000  0.0000  LLH_barrel_shifter_S3216_S6425_S9611_S12816_1
+u_core/round_pipe_2__subsequent_u_round/u_shift10
+                                     76.6034      0.2     76.6034     0.0000  0.0000  LLH_barrel_shifter_S3231_S6462_S966_S128105_1
+u_core/round_pipe_2__subsequent_u_round/u_shift11
+                                     77.5250      0.2     77.5250     0.0000  0.0000  LLH_barrel_shifter_S3228_S6433_S9643_S12848_1
+u_core/round_pipe_2__subsequent_u_round/u_shift12
+                                     73.8755      0.2     73.8755     0.0000  0.0000  LLH_barrel_shifter_S3210_S641_S965_S12876_1
+u_core/round_pipe_2__subsequent_u_round/u_shift13
+                                     76.7877      0.2     76.7877     0.0000  0.0000  LLH_barrel_shifter_S3215_S6430_S9632_S128103_1
+u_core/round_pipe_2__subsequent_u_round/u_shift14
+                                     84.5292      0.2     84.5292     0.0000  0.0000  LLH_barrel_shifter_S324_S6431_S9667_S12826_1
+u_core/round_pipe_2__subsequent_u_round/u_shift15
+                                     72.3640      0.2     72.3640     0.0000  0.0000  LLH_barrel_shifter_S329_S644_S9614_S128101_1
+u_core/round_pipe_2__subsequent_u_round/u_shift16
+                                     65.4336      0.2     65.4336     0.0000  0.0000  LLH_barrel_shifter_S327_S6438_S9670_S1285_1
+u_core/round_pipe_2__subsequent_u_round/u_shift17
+                                     80.4004      0.2     80.4004     0.0000  0.0000  LLH_barrel_shifter_S3220_S645_S967_S12836_1
+u_core/round_pipe_2__subsequent_u_round/u_shift18
+                                     71.2950      0.2     71.2950     0.0000  0.0000  LLH_barrel_shifter_S3217_S648_S9648_S12891_1
+u_core/round_pipe_2__subsequent_u_round/u_shift19
+                                     72.5484      0.2     72.5484     0.0000  0.0000  LLH_barrel_shifter_S3230_S6447_S961_S12842_1
+u_core/round_pipe_2__subsequent_u_round/u_shift2
+                                     85.3402      0.2     85.3402     0.0000  0.0000  LLH_barrel_shifter_S3213_S6420_S9628_S12855_1
+u_core/round_pipe_2__subsequent_u_round/u_shift20
+                                     78.2623      0.2     78.2623     0.0000  0.0000  LLH_barrel_shifter_S3212_S6419_S9655_S12878_1
+u_core/round_pipe_2__subsequent_u_round/u_shift21
+                                     73.5437      0.2     73.5437     0.0000  0.0000  LLH_barrel_shifter_S321_S6452_S9694_S128113_1
+u_core/round_pipe_2__subsequent_u_round/u_shift22
+                                     74.2072      0.2     74.2072     0.0000  0.0000  LLH_barrel_shifter_S326_S6457_S9645_S12844_1
+u_core/round_pipe_2__subsequent_u_round/u_shift23
+                                     63.3324      0.2     63.3324     0.0000  0.0000  LLH_barrel_shifter_S3227_S6434_S964_S128127_1
+u_core/round_pipe_2__subsequent_u_round/u_shift3
+                                     75.7924      0.2     75.7924     0.0000  0.0000  LLH_barrel_shifter_S3226_S6451_S9653_S128118_1
+u_core/round_pipe_2__subsequent_u_round/u_shift4
+                                     83.4970      0.2     83.4970     0.0000  0.0000  LLH_barrel_shifter_S328_S6415_S9619_S12810_1
+u_core/round_pipe_2__subsequent_u_round/u_shift5
+                                     73.6911      0.2     73.6911     0.0000  0.0000  LLH_barrel_shifter_S3229_S6440_S9634_S12829_1
+u_core/round_pipe_2__subsequent_u_round/u_shift6
+                                     86.7779      0.2     86.7779     0.0000  0.0000  LLH_barrel_shifter_S322_S6437_S9657_S12872_1
+u_core/round_pipe_2__subsequent_u_round/u_shift7
+                                     67.6823      0.2     67.6823     0.0000  0.0000  LLH_barrel_shifter_S3223_S646_S9688_S12811_1
+u_core/round_pipe_2__subsequent_u_round/u_shift8
+                                     79.2576      0.2     79.2576     0.0000  0.0000  LLH_barrel_shifter_S3221_S6436_S9652_S12835_1
+u_core/round_pipe_2__subsequent_u_round/u_shift9
+                                     72.5852      0.2     72.5852     0.0000  0.0000  LLH_barrel_shifter_S3218_S6463_S9673_S12858_1
+u_core/round_pipe_3__subsequent_u_round
+                                   6749.8722     17.2   5187.8339     0.0000  0.0000  LLH_llh_round_W_MAX128_ROWS24_0
+u_core/round_pipe_3__subsequent_u_round/u_shift0
+                                     46.8541      0.1     46.8541     0.0000  0.0000  LLH_barrel_shifter_S323_S642_S962_S1281_0
+u_core/round_pipe_3__subsequent_u_round/u_shift1
+                                     66.7976      0.2     66.7976     0.0000  0.0000  LLH_barrel_shifter_S3216_S6425_S9611_S12816_0
+u_core/round_pipe_3__subsequent_u_round/u_shift10
+                                     61.7103      0.2     61.7103     0.0000  0.0000  LLH_barrel_shifter_S3231_S6462_S966_S128105_0
+u_core/round_pipe_3__subsequent_u_round/u_shift11
+                                     65.0650      0.2     65.0650     0.0000  0.0000  LLH_barrel_shifter_S3228_S6433_S9643_S12848_0
+u_core/round_pipe_3__subsequent_u_round/u_shift12
+                                     61.2680      0.2     61.2680     0.0000  0.0000  LLH_barrel_shifter_S3210_S641_S965_S12876_0
+u_core/round_pipe_3__subsequent_u_round/u_shift13
+                                     64.9544      0.2     64.9544     0.0000  0.0000  LLH_barrel_shifter_S3215_S6430_S9632_S128103_0
+u_core/round_pipe_3__subsequent_u_round/u_shift14
+                                     69.9679      0.2     69.9679     0.0000  0.0000  LLH_barrel_shifter_S324_S6431_S9667_S12826_0
+u_core/round_pipe_3__subsequent_u_round/u_shift15
+                                     63.5167      0.2     63.5167     0.0000  0.0000  LLH_barrel_shifter_S329_S644_S9614_S128101_0
+u_core/round_pipe_3__subsequent_u_round/u_shift16
+                                     53.3053      0.1     53.3053     0.0000  0.0000  LLH_barrel_shifter_S327_S6438_S9670_S1285_0
+u_core/round_pipe_3__subsequent_u_round/u_shift17
+                                     69.5624      0.2     69.5624     0.0000  0.0000  LLH_barrel_shifter_S3220_S645_S967_S12836_0
+u_core/round_pipe_3__subsequent_u_round/u_shift18
+                                     65.5442      0.2     65.5442     0.0000  0.0000  LLH_barrel_shifter_S3217_S648_S9648_S12891_0
+u_core/round_pipe_3__subsequent_u_round/u_shift19
+                                     62.0421      0.2     62.0421     0.0000  0.0000  LLH_barrel_shifter_S3230_S6447_S961_S12842_0
+u_core/round_pipe_3__subsequent_u_round/u_shift2
+                                     68.7882      0.2     68.7882     0.0000  0.0000  LLH_barrel_shifter_S3213_S6420_S9628_S12855_0
+u_core/round_pipe_3__subsequent_u_round/u_shift20
+                                     61.8578      0.2     61.8578     0.0000  0.0000  LLH_barrel_shifter_S3212_S6419_S9655_S12878_0
+u_core/round_pipe_3__subsequent_u_round/u_shift21
+                                     65.4336      0.2     65.4336     0.0000  0.0000  LLH_barrel_shifter_S321_S6452_S9694_S128113_0
+u_core/round_pipe_3__subsequent_u_round/u_shift22
+                                     61.8947      0.2     61.8947     0.0000  0.0000  LLH_barrel_shifter_S326_S6457_S9645_S12844_0
+u_core/round_pipe_3__subsequent_u_round/u_shift23
+                                     76.6771      0.2     76.6771     0.0000  0.0000  LLH_barrel_shifter_S3227_S6434_S964_S128127_0
+u_core/round_pipe_3__subsequent_u_round/u_shift3
+                                     63.5535      0.2     63.5535     0.0000  0.0000  LLH_barrel_shifter_S3226_S6451_S9653_S128118_0
+u_core/round_pipe_3__subsequent_u_round/u_shift4
+                                     69.0094      0.2     69.0094     0.0000  0.0000  LLH_barrel_shifter_S328_S6415_S9619_S12810_0
+u_core/round_pipe_3__subsequent_u_round/u_shift5
+                                     71.9954      0.2     71.9954     0.0000  0.0000  LLH_barrel_shifter_S3229_S6440_S9634_S12829_0
+u_core/round_pipe_3__subsequent_u_round/u_shift6
+                                     71.3318      0.2     71.3318     0.0000  0.0000  LLH_barrel_shifter_S322_S6437_S9657_S12872_0
+u_core/round_pipe_3__subsequent_u_round/u_shift7
+                                     65.7285      0.2     65.7285     0.0000  0.0000  LLH_barrel_shifter_S3223_S646_S9688_S12811_0
+u_core/round_pipe_3__subsequent_u_round/u_shift8
+                                     67.0556      0.2     67.0556     0.0000  0.0000  LLH_barrel_shifter_S3221_S6436_S9652_S12835_0
+u_core/round_pipe_3__subsequent_u_round/u_shift9
+                                     68.1247      0.2     68.1247     0.0000  0.0000  LLH_barrel_shifter_S3218_S6463_S9673_S12858_0
+u_core/u_rom                        413.6509      1.1    413.6509     0.0000  0.0000  LLH_const_rom_0
+u_msg_padder                       2903.4087      7.4   1708.5727   943.8290  0.0000  LLH_msg_padder_0
+u_msg_padder/clk_cg_clock_0           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_10
+u_msg_padder/clk_cg_clock_1           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_9
+u_msg_padder/clk_cg_clock_10          0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_0
+u_msg_padder/clk_cg_clock_2           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_8
+u_msg_padder/clk_cg_clock_3           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_7
+u_msg_padder/clk_cg_clock_4           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_6
+u_msg_padder/clk_cg_clock_5           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_5
+u_msg_padder/clk_cg_clock_6           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_4
+u_msg_padder/clk_cg_clock_7           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_3
+u_msg_padder/clk_cg_clock_8           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_2
+u_msg_padder/clk_cg_clock_9           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_1
+u_msg_padder/u_msg_mask             241.2749      0.6    241.2749     0.0000  0.0000  LLH_msg_mask1024_0
+--------------------------------  ----------  -------  ----------  ---------  ------  ----------------------------------------------
+Total                                                  33622.4752  5634.6256  0.0000
+
+1

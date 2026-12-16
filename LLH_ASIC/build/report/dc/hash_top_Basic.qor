@@ -1,0 +1,201 @@
+ 
+****************************************
+Report : qor
+Design : hash_top
+Version: P-2019.03
+Date   : Mon Dec 14 15:38:05 2026
+****************************************
+
+
+  Timing Path Group 'node_clock'
+  -----------------------------------
+  Levels of Logic:              20.00
+  Critical Path Length:          0.91
+  Critical Path Slack:           0.00
+  Critical Path Clk Period:      1.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:         48
+  Hierarchical Port Count:      16529
+  Leaf Cell Count:             117894
+  Buf/Inv Cell Count:           16890
+  Buf Cell Count:                1254
+  Inv Cell Count:               15636
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:    111470
+  Sequential Cell Count:         6424
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:    19675.570428
+  Noncombinational Area:  5447.503992
+  Buf/Inv Area:           1872.912388
+  Total Buffer Area:           143.33
+  Total Inverter Area:        1729.59
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:             25123.074421
+  Design Area:           25123.074421
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:        118486
+  Nets With Violations:             6
+  Max Trans Violations:             6
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: node53
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.07
+  Logic Optimization:                 30.73
+  Mapping Optimization:             4085.94
+  -----------------------------------------
+  Overall Compile Time:             6823.25
+  Overall Compile Wall Clock Time:   737.50
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1
+ 
+****************************************
+Report : area
+Design : hash_top
+Version: P-2019.03
+Date   : Mon Dec 14 15:38:14 2026
+****************************************
+
+Library(s) Used:
+
+
+Number of ports:                        16881
+Number of nets:                        133279
+Number of cells:                       118377
+Number of combinational cells:         111470
+Number of sequential cells:              6424
+Number of macros/black boxes:               0
+Number of buf/inv:                      16890
+Number of references:                       8
+
+Combinational area:              19675.570428
+Buf/Inv area:                     1872.912388
+Noncombinational area:            5447.503992
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 25123.074421
+Total area:                 undefined
+ 
+****************************************
+Report : area
+Design : hash_top
+Version: P-2019.03
+Date   : Mon Dec 14 15:38:14 2026
+****************************************
+
+Library(s) Used:
+
+
+Number of ports:                        16881
+Number of nets:                        133279
+Number of cells:                       118377
+Number of combinational cells:         111470
+Number of sequential cells:              6424
+Number of macros/black boxes:               0
+Number of buf/inv:                      16890
+Number of references:                       8
+
+Combinational area:              19675.570428
+Buf/Inv area:                     1872.912388
+Noncombinational area:            5447.503992
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 25123.074421
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ----------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-  Black-
+                                  Total       Total    national    national   boxes   Design
+--------------------------------  ----------  -------  ----------  ---------  ------  --------------------------------------------
+hash_top                          25123.0744    100.0     11.8333     0.0000  0.0000  hash_top
+u_axi                               526.4917      2.1    422.9407   100.8968  0.0000  LLH_axi_slave_0
+u_axi/aclk_cg_clock_0                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_axi_slave_0_2
+u_axi/aclk_cg_clock_1                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_axi_slave_0_1
+u_axi/aclk_cg_clock_2                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_axi_slave_0_0
+u_core                            22281.6710     88.7   7594.9057  4349.6203  0.0000  LLH_hash_core_0
+u_core/clk_cg_clock_0                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_hash_core_0_5
+u_core/clk_cg_clock_1                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_hash_core_0_4
+u_core/clk_cg_clock_2                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_hash_core_0_3
+u_core/clk_cg_clock_3                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_hash_core_0_2
+u_core/clk_cg_clock_4                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_hash_core_0_1
+u_core/clk_cg_clock_5                 0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_hash_core_0_0
+u_core/shift_loop_0__u_shift        122.1304      0.5    122.1304     0.0000  0.0000  LLH_barrel_shifter_23
+u_core/shift_loop_10__u_shift       528.1505      2.1    528.1505     0.0000  0.0000  LLH_barrel_shifter_13
+u_core/shift_loop_11__u_shift       451.2891      1.8    451.2891     0.0000  0.0000  LLH_barrel_shifter_12
+u_core/shift_loop_12__u_shift       354.7423      1.4    354.7423     0.0000  0.0000  LLH_barrel_shifter_11
+u_core/shift_loop_13__u_shift       521.0358      2.1    521.0358     0.0000  0.0000  LLH_barrel_shifter_10
+u_core/shift_loop_14__u_shift       474.6609      1.9    474.6609     0.0000  0.0000  LLH_barrel_shifter_9
+u_core/shift_loop_15__u_shift       484.8353      1.9    484.8353     0.0000  0.0000  LLH_barrel_shifter_8
+u_core/shift_loop_16__u_shift       196.8538      0.8    196.8538     0.0000  0.0000  LLH_barrel_shifter_7
+u_core/shift_loop_17__u_shift       182.2188      0.7    182.2188     0.0000  0.0000  LLH_barrel_shifter_6
+u_core/shift_loop_18__u_shift       490.7336      2.0    490.7336     0.0000  0.0000  LLH_barrel_shifter_5
+u_core/shift_loop_19__u_shift       449.9989      1.8    449.9989     0.0000  0.0000  LLH_barrel_shifter_4
+u_core/shift_loop_1__u_shift        310.3580      1.2    310.3580     0.0000  0.0000  LLH_barrel_shifter_22
+u_core/shift_loop_20__u_shift       518.7502      2.1    518.7502     0.0000  0.0000  LLH_barrel_shifter_3
+u_core/shift_loop_21__u_shift       518.5290      2.1    518.5290     0.0000  0.0000  LLH_barrel_shifter_2
+u_core/shift_loop_22__u_shift       449.7039      1.8    449.7039     0.0000  0.0000  LLH_barrel_shifter_1
+u_core/shift_loop_23__u_shift       532.7954      2.1    532.7954     0.0000  0.0000  LLH_barrel_shifter_0
+u_core/shift_loop_2__u_shift        236.1139      0.9    236.1139     0.0000  0.0000  LLH_barrel_shifter_21
+u_core/shift_loop_3__u_shift        388.4728      1.5    388.4728     0.0000  0.0000  LLH_barrel_shifter_20
+u_core/shift_loop_4__u_shift        351.6088      1.4    351.6088     0.0000  0.0000  LLH_barrel_shifter_19
+u_core/shift_loop_5__u_shift        451.2522      1.8    451.2522     0.0000  0.0000  LLH_barrel_shifter_18
+u_core/shift_loop_6__u_shift        521.3676      2.1    521.3676     0.0000  0.0000  LLH_barrel_shifter_17
+u_core/shift_loop_7__u_shift        462.2746      1.8    462.2746     0.0000  0.0000  LLH_barrel_shifter_16
+u_core/shift_loop_8__u_shift        407.1629      1.6    407.1629     0.0000  0.0000  LLH_barrel_shifter_15
+u_core/shift_loop_9__u_shift        517.2757      2.1    517.2757     0.0000  0.0000  LLH_barrel_shifter_14
+u_core/u_rom                        409.5222      1.6    409.5222     0.0000  0.0000  LLH_const_rom_0
+u_msg_padder                       2303.0784      9.2   1314.0542   979.2922  0.0000  LLH_msg_padder_0
+u_msg_padder/clk_cg_clock_0           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_10
+u_msg_padder/clk_cg_clock_1           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_9
+u_msg_padder/clk_cg_clock_10          0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_0
+u_msg_padder/clk_cg_clock_2           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_8
+u_msg_padder/clk_cg_clock_3           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_7
+u_msg_padder/clk_cg_clock_4           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_6
+u_msg_padder/clk_cg_clock_5           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_5
+u_msg_padder/clk_cg_clock_6           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_4
+u_msg_padder/clk_cg_clock_7           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_3
+u_msg_padder/clk_cg_clock_8           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_2
+u_msg_padder/clk_cg_clock_9           0.8847      0.0      0.0000     0.8847  0.0000  LLH_SNPS_CLOCK_GATE_HIGH_LLH_msg_padder_0_1
+--------------------------------  ----------  -------  ----------  ---------  ------  --------------------------------------------
+Total                                                  19675.5704  5447.5040  0.0000
+
+1
